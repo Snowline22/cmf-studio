@@ -1,0 +1,15 @@
+.DS_Store
+Thumbs.db
+node_modules/
+.openai/
+.env
+.env.*
+*.ai
+*.zip
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.webp
+CMF_Backup/
+*.json
