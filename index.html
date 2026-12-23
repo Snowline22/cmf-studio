@@ -1,0 +1,122 @@
+<!doctype html><html lang="zh-CN">
+<head><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>CMF Studio · 工艺图工作台</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<svg viewBox="0 0 32 32">
+<path fill="currentColor" d="M2 9 16 2 30 9 16 16Z"/>
+<path d="M2 16 16 23 30 16M2 23 16 30 30 23"/>
+</svg>
+<b>CMF Studio</b>
+<div class=sep>
+</div>
+<button id=products aria-expanded=false data-i=folder>产品列表 ▾</button>
+<div id=nameBox>
+<input id=title aria-label="项目名" placeholder="点击修改项目名" autocomplete=off>
+<button id=editName data-i=pencil title="修改项目名">
+</button>
+</div>
+<div class=grow>
+</div>
+<small id=save>
+</small>
+<button class=outline id=upload data-i=upload>导入渲染图</button>
+<button class=primary id=exportBtn data-i=down>导出图纸 ﹀</button>
+</header>
+<div id=library hidden>
+<div class=row>
+<strong>产品列表</strong>
+<small id=total>
+</small>
+<div class=grow>
+</div>
+<button id=newProduct data-i=plus>导入新产品</button>
+</div>
+<input id=search type=search placeholder="搜索项目名" aria-label="搜索项目名">
+<div id=projects>
+</div>
+<small>项目保存在当前浏览器，切换时自动保存</small>
+</div>
+<div id=menu hidden>
+<button id=aiOne>当前项目 AI（文字转曲）</button>
+<button id=aiAll>全部项目 AI + 工程备份 ZIP</button>
+<hr style="border:1px solid #eef0f4">
+<button id=pdf>A4 横版 PDF</button>
+<button id=svgExport>可编辑矢量图 SVG</button>
+<button id=png>高清 PNG</button>
+<hr style="border:1px solid #eef0f4">
+<button id=project>保存可编辑工程</button>
+<button id=open>打开工程（JSON / 原始 AI）</button>
+<button id=demo>新建音箱示例</button>
+</div>
+<input type=file id=file hidden accept="image/png,image/jpeg,image/webp">
+<input type=file id=json hidden accept=".json,.ai">
+<main>
+<section>
+<div class=bar>
+<div class=float>
+<button id=pick data-i=mouse>选择</button>
+<button id=add data-i=plus>添加标注</button>
+<button id=auto data-i=star>自动识别</button>
+</div>
+<div class="float sizing">
+<label for=imageSize>产品大小</label>
+<input type=range min=20 max=100 value=100 id=imageSize>
+<button id=resetSize title="恢复默认大小">100%</button>
+<button id=fitSize title="根据主体和标注点适配图纸">适配</button>
+</div>
+<div class=grow>
+</div>
+<div class=float>
+<button id=undo title=撤销 data-i=undo>
+</button>
+<button id=redo title=重做 data-i=redo>
+</button>
+<div class=sep>
+</div>
+<button id=preview data-i=eye>预览</button>
+</div>
+</div>
+<div id=view>
+<canvas id=paper width=3360 height=2376>
+</canvas>
+</div>
+<footer>
+<small id=help>点击零件或文字编辑 · 拖动圆点调整引线</small>
+<div class=float>
+<button id=minus data-i=minus title=缩小>
+</button>
+<button id=zoom title="整页缩放，点击恢复">100%</button>
+<button id=plus data-i=plus title=放大>
+</button>
+<div class=sep>
+</div>
+<button id=fit title=适应窗口 data-i=fit>
+</button>
+</div>
+<small class=optional>A4 横向　297 × 210 mm</small>
+</footer>
+</section>
+<aside>
+<nav>
+<button id=parts>零件属性</button>
+<button id=sheet>图纸信息</button>
+</nav>
+<div id=editor>
+</div>
+<div class=heading id=count>
+</div>
+<div id=list>
+</div>
+<div id=info hidden>
+</div>
+</aside>
+</main>
+<div id=toast></div>
+<script src=app.js>
+</script>
+<script src=illustrator.js>
+</script>
+</body>
+</html>
