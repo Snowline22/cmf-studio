@@ -13,6 +13,7 @@ python -m http.server 8000 --bind 127.0.0.1
 ```
 
 用近期版本的 Chrome 或 Edge 打开 [http://127.0.0.1:8000](http://127.0.0.1:8000)。也可以将根目录的 HTML、CSS 和两个 JS 文件一起部署到 HTTPS 静态站点。请使用 localhost、回环地址或 HTTPS，以便浏览器提供必要的安全上下文。
+<img width="2550" height="1435" alt="image" src="https://github.com/user-attachments/assets/ec854cc3-68c4-4bba-87fb-b44238cd303f" />
 
 ## 制作第一张图
 
